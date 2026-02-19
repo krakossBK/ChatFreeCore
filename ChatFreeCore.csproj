@@ -1,0 +1,85 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DAL\Extensions\AdFilesQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdInvitedUserQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdPhotosQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdProductsQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdSubScriptionExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AdViewsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\AuctionsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\BidsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\ChangeHistoryQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\DeletedMessagesExtensions.cs" />
+    <Compile Remove="DAL\Extensions\DialogInfoExtensions.cs" />
+    <Compile Remove="DAL\Extensions\FileQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\GroupsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\H1H2H3H4H5H6QueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\HelpSectionQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\HelpTextsQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\ImageSliderQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\MessageSentFromEmailQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\NewsDefaultQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\OfferQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\OffersProductRankQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\OffersRankQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\OfferViewQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\OkdpQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\PartnersQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\PartnersToGroupsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\PhotoQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\ProductOfferQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\PushClientQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\QuoteQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\RegionQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\RoomQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\SearchQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\SmsIntRuClientQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\TariffPlanQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\TelegramBotGeneralDataQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\TickerQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\TownQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserBlackListQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserBuyerQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserEdsExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserEmailToHourGeneralDataQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserEmailToHourQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserFavoriteAdQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\UserLoginEventQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserPaymentFileQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserPaymentQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserSearchFilterExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserSubScriptionQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UsersUnregisteredQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserTariffPlanQueryExtensions.cs" />
+    <Compile Remove="DAL\Extensions\UserTariffPlansUsedQueryExtension.cs" />
+    <Compile Remove="DAL\Extensions\VozmozhnostiQueryExtensions.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="Mapster" Version="7.4.0" />
+    <PackageReference Include="Mapster.Async" Version="2.0.1" />
+    <PackageReference Include="Mapster.Core" Version="1.2.1" />
+    <PackageReference Include="Mapster.DependencyInjection" Version="1.0.1" />
+    <PackageReference Include="Mapster.EFCore" Version="5.1.1" />
+    <PackageReference Include="MediatR" Version="14.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore" Version="9.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.13">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+    <PackageReference Include="System.Net.Http.Json" Version="10.0.3" />
+    <PackageReference Include="System.Text.Json" Version="10.0.3" />
+  </ItemGroup>
+
+</Project>
